@@ -1,0 +1,30 @@
+{
+  "version": "1.1.0",
+  "versionCode": 110,
+  "updated_at": "2026-12-25",
+  "author": "Tsifrokayf",
+  "repo": "https://github.com/Tsifrokayf/GalaxyBudsLDACFlasher",
+  "donate_url": "https://pay.cloudtips.ru/p/d783fec6",
+  "release_url": "https://github.com/Tsifrokayf/GalaxyBudsLDACFlasher/releases/latest",
+  "changelog": [
+    "Исправлена сборка патчера под ARMv8-M Mainline (Cortex-M33, 0 инструкций ARMv8.1-M) с обязательным верификатором ISA для BES1600/1603/1700/1702",
+    "Добавлена кнопка «Экспорт диагностики» в журнале: снимает сырые HEX-ответы SPP, телеметрию наушников, метаданные BES и журнал в .json для отправки на GitHub",
+    "Явно выделены непроверенные на железе модели (риск 50/50 с рекомендацией скинуть логи на GitHub) и отказ от ответственности для проверенной R510",
+    "Добавлены кодеки aptX HD (24 бит) и aptX Classic в дополнение к LDAC (0 Б лишней RAM) и аппаратное усиление громкости DAC (0..+9.0 дБ, потолок +6.0 дБ)",
+    "Выпущены нативные версии для macOS (.app), Windows (x64 .exe) и Android (.apk) со встроенным офлайн-патчером"
+  ],
+  "platforms": {
+    "macos": {
+      "file": "GalaxyBudsFlasher-macOS-1.1.0.zip",
+      "url": "https://github.com/Tsifrokayf/GalaxyBudsLDACFlasher/releases/latest/download/GalaxyBudsFlasher-macOS-1.1.0.zip"
+    },
+    "windows": {
+      "file": "GalaxyBudsFlasher-Windows-x64.exe",
+      "url": "https://github.com/Tsifrokayf/GalaxyBudsLDACFlasher/releases/latest/download/GalaxyBudsFlasher-Windows-x64.exe"
+    },
+    "android": {
+      "file": "GalaxyBudsFlasher-1.1.0.apk",
+      "url": "https://github.com/Tsifrokayf/GalaxyBudsLDACFlasher/releases/latest/download/GalaxyBudsFlasher-1.1.0.apk"
+    }
+  }
+}

@@ -1,0 +1,18 @@
+# Build artifacts & release binaries (distributed via GitHub Releases)
+GalaxyBuds LDAC Flasher.app/
+GalaxyBudsFlasher-*.apk
+GalaxyBudsFlasher-*.apk.idsig
+GalaxyBudsFlasher-*.exe
+GalaxyBudsFlasher-*.zip
+main
+
+# Platform build directories
+android/build/
+windows/target/
+patcher/out/
+patcher/__pycache__/
+**/__pycache__/
+*.pyc
+.DS_Store
+*.swp
+*.log
