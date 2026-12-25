@@ -42,7 +42,7 @@ struct ProtocolTestRunner {
         print("  OK: SppFrame & SppStreamParser roundtrip verified")
 
         print("=== 3. FotaBinary verification on ALL 6 real patched LDAC images ===")
-        let outDir = "/Users/tsifrokayf/Desktop/OnePlus16/GalaxyBudsLDAC/out"
+        let outDir = ProcessInfo.processInfo.environment["BUDS_REF_OUT_DIR"] ?? "../GalaxyBudsLDAC/out"
         let expected: [(String, BudsModelCode)] = [
             ("FOTA_R510XXU0AZK1_ldac.bin", .r510),
             ("FOTA_R420XXU0AZC1_ldac.bin", .r420),
